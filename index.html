@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="shortcut icon" href="#" type="image/x-icon" />
+
+    <link rel="stylesheet" href="./CSS/styles.css" />
+    <script type="module" src="JS/main.js"></script>
+
+    <title>Läslista</title>
+  </head>
+  <body>
+    <h1>Läslista</h1>
+
+    <form id="booksForm">
+      <input
+        type="text"
+        name="title"
+        id="bookTitle"
+        placeholder="Bok titel"
+        required
+      />
+      <input
+        type="text"
+        name="author"
+        id="bookAuthor"
+        placeholder="Författare"
+        required
+      />
+      <button>Lägg till bok</button>
+    </form>
+
+    <select name="filter" id="filterBooks">
+      <option value="all">Alla mina böcker</option>
+      <option value="favorites">Mina favoriter</option>
+    </select>
+
+    <select name="sort" id="sortBooks">
+      <option value="addedAsc">Äldsta tillagda först</option>
+      <option value="addedDesc">Senaste tillagda först</option>
+      <option value="titleAsc">Titel A-Ö</option>
+      <option value="titleDesc">Titel Ö-A</option>
+      <option value="authorAsc">Författare A-Ö</option>
+      <option value="authorDesc">Författare Ö-A</option>
+    </select>
+
+    <div id="booksList"></div>
+  </body>
+</html>
